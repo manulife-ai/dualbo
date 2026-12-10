@@ -12,7 +12,7 @@
 
 <sup>1</sup>University of Waterloo &nbsp;&nbsp; <sup>2</sup>Vector Institute &nbsp;&nbsp; <sup>3</sup>Manulife
 
-📄 **[Paper](#)** (link coming soon) &nbsp;|&nbsp; 💻 **[Code](#quickstart)** &nbsp;|&nbsp; 📚 **[Citation](#citation)**
+📄 **[Paper](https://arxiv.org/html/2612.02673v1)** &nbsp;|&nbsp; 💻 **[Code](#quickstart)** &nbsp;|&nbsp; 📚 **[Citation](#citation)**
 
 </div>
 
@@ -25,7 +25,7 @@
 - **Generates diverse prompt candidates.** The LLM first proposes distinct rewriting strategies, then turns each strategy into one candidate prompt.
 - **Uses a dual-view Gaussian process surrogate.** The surrogate combines a prompt's **semantic** embedding with its **behavior** (per-example correctness). Early rounds rely on semantics, and later rounds shift toward behavior.
 
-See the [paper](#) for the method details, results, and ablations.
+See the [paper](https://arxiv.org/html/2612.02673v1) for the method details, results, and ablations.
 
 ## What's included
 
